@@ -1,0 +1,5 @@
+.env
+.state/
+docker-ssl/
+*.bak
+*.log
